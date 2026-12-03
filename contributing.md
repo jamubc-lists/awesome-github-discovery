@@ -1,10 +1,10 @@
 # Contribution Guidelines
 
-Thanks for helping improve **Awesome GitHub Similar Repository Finders**! Please follow these guidelines so the list stays useful and consistent.
+Thanks for helping improve **Awesome GitHub Discovery**! Please follow these guidelines so the list stays useful and consistent.
 
 ## What Belongs Here
 
-- Only things that fit the scope in the [readme](readme.md#readme): Tools that find GitHub repositories similar to a given repository.
+- Only things that fit the scope in the [readme](readme.md#readme): Tools for discovering similar and related repositories on GitHub.
 - Only things you would actually recommend. This is a curated list, not a list of everything.
 - No unmaintained, archived or deprecated projects, unless they are clearly marked as such.
 - No duplicates. Search the list (and the closed pull requests) before suggesting something.
@@ -28,7 +28,7 @@ Thanks for helping improve **Awesome GitHub Similar Repository Finders**! Please
 
 ## Updating or Removing an Entry
 
-Open a pull request (or an [issue](https://github.com/jamubc-lists/awesome-github-similar-repository-finders/issues/new/choose)) that explains why: the project moved, changed pricing, was abandoned, or a better alternative exists.
+Open a pull request (or an [issue](https://github.com/jamubc-lists/awesome-github-discovery/issues/new/choose)) that explains why: the project moved, changed pricing, was abandoned, or a better alternative exists.
 
 ## Linting
 

@@ -4,4 +4,4 @@ This project follows the [Contributor Covenant, version 2.1](https://www.contrib
 
 In short: be respectful, assume good faith, give constructive feedback, and keep discussion focused on improving the list. Harassment, personal attacks and discriminatory language are not tolerated.
 
-Report unacceptable behavior to the maintainer by opening a private [security advisory](https://github.com/jamubc-lists/awesome-github-similar-repository-finders/security/advisories/new) or by contacting https://github.com/jamubc-lists. Reports are handled confidentially.
+Report unacceptable behavior to the maintainer by opening a private [security advisory](https://github.com/jamubc-lists/awesome-github-discovery/security/advisories/new) or by contacting https://github.com/jamubc-lists. Reports are handled confidentially.

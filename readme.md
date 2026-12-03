@@ -1,6 +1,6 @@
-# Awesome GitHub Similar Repository Finders [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome GitHub Discovery [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Tools that find GitHub repositories similar to a given repository.
+> Tools for discovering similar and related repositories on GitHub.
 
 Each tool was tried through its browser extension.
 
