@@ -7,15 +7,10 @@ Each tool was tried through its browser extension.
 ## Contents
 
 - [Tools](#tools)
-- [Related](#related)
 
 ## Tools
 
 - [SimRepo](https://github.com/Mubelotix/SimRepo) - Browser extension and website that suggest similar repositories based on who starred them, using a model trained on over 300 million GitHub stars.
-
-## Related
-
-- [Awesome](https://github.com/sindresorhus/awesome#readme) - Curated lists of awesome lists.
 
 ## Contributing
 
